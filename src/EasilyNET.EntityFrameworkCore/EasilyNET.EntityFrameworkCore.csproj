@@ -18,7 +18,7 @@
 
 	<ItemGroup>
 	  <PackageReference Include="CliWrap" Version="3.6.6" />
-	  <PackageReference Include="EasilyNET.Core" Version="2.1.6" />
+	  <PackageReference Include="EasilyNET.Core" Version="6.26.201.257" />
 	</ItemGroup>
 
 	<ItemGroup Condition="'$(TargetFramework)' == 'net8.0'">
