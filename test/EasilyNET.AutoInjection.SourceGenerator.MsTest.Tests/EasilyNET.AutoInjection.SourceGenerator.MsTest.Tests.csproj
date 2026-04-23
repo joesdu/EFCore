@@ -7,7 +7,7 @@
 		<LangVersion>preview</LangVersion>
 	</PropertyGroup>
   <ItemGroup>
-    <PackageReference Include="EasilyNET.AutoDependencyInjection" Version="2.1.6" />
+    <PackageReference Include="EasilyNET.AutoDependencyInjection" Version="6.26.201.257" />
     <PackageReference Include="Microsoft.NET.Test.Sdk" Version="17.10.0-preview-24080-01" />
     <PackageReference Include="MSTest.TestAdapter" Version="3.2.1" />
     <PackageReference Include="MSTest.TestFramework" Version="3.2.1" />
